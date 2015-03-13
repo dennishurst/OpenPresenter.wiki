@@ -5,8 +5,15 @@ Song
 Scene
 Verse
 
-Common data structures:
-    {
-        "ID": "some unique id for this object",
-        "DataType": "Scene",
-    ...}
+Common data for all  structures:
+
+    {  
+        "ID": "some unique id for this object",  
+        "DataType": "Scene",  
+    ...}  
+
+Potential values for DataType are as follows and are used by the HTML client to render the correct view.
+
+    Scene - A scene from the current "play"
+    Song - a song
+    Verse - Bible verse
