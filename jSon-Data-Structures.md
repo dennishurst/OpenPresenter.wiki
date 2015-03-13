@@ -6,7 +6,7 @@ Scene
 Verse
 
 Common data structures:
-{
-"ID": "some unique id for this object",
-"DataType": "Scene",
-...}
+    {
+        "ID": "some unique id for this object",
+        "DataType": "Scene",
+    ...}
