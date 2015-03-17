@@ -2,4 +2,4 @@
 
 /api/NextScene/(current scene id)
 
-Response: json for next scene object, see [Scene object](Secne-object)
+Response: json for next scene object, see [Scene object](Scene-object)
