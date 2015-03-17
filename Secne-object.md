@@ -3,6 +3,7 @@ Sample data can be found at [http://shakespeare.mit.edu/romeo_juliet/romeo_julie
 Data Elements
 * _id: Unique ID for the item
 * dataType: What sort of object is this
+* Options: Scene, Song, Verse
 * description: ....well...
 * sceneOrder: The order the scene should be shown in.  May change. to master table
 
