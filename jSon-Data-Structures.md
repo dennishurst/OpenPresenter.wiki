@@ -1,5 +1,11 @@
 Welcome to the OpenPresenter wiki
 
+    Service - Object container for a service, contains
+        Act - Acts contain Scenes.
+            Scenes - can be Songs, Scenes, or verses
+
+
+
 Key Types:
 Song
 Scene
