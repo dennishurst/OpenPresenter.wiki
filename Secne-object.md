@@ -13,7 +13,6 @@ Sample Data:
       "_id": "1",
       "dataType": "Scene",
       "description": "Act 2, Scene 2: Capulet's orchard.",
-      "sceneOrder": 2,
       "act": 1,
       "lines": [
         {"role": "",
